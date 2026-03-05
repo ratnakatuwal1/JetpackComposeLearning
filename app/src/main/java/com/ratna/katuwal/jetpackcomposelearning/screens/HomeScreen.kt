@@ -124,6 +124,7 @@ fun HomeScreen(modifier: Modifier = Modifier) {
             color = Color(0xff272140),
             fontWeight = FontWeight.Bold,
             modifier = Modifier.padding(bottom = 16.dp)
+
         )
 
     }
